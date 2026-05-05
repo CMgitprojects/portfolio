@@ -1,5 +1,14 @@
 export interface SanitizedGithub {
   username: string;
+  display: boolean;
+}
+
+export interface SanitizedLocalProfile {
+  name: string;
+  bio?: string;
+  location?: string;
+  company?: string;
+  avatar?: string;
 }
 
 export interface SanitizedGitHubProjects {
@@ -75,6 +84,7 @@ export interface SanitizedExperience {
   from: string;
   to: string;
   companyLink?: string;
+  highlights?: Array<string>;
 }
 
 export interface SanitizedCertification {
@@ -126,6 +136,7 @@ export interface SanitizedThemeConfig {
 
 export interface SanitizedConfig {
   github: SanitizedGithub;
+  profile?: SanitizedLocalProfile;
   projects: SanitizedProjects;
   seo: SanitizedSEO;
   social: SanitizedSocial;

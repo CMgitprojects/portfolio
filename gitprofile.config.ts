@@ -2,7 +2,14 @@
 
 const CONFIG = {
   github: {
-    username: 'arifszn', // Your GitHub org/user name. (This is the only required config)
+    username: 'cjnew', // Hidden for now, but kept here for future GitHub display.
+    display: false,
+  },
+  profile: {
+    name: 'Christian Marbury',
+    bio: 'Software Engineering graduate with experience in academic technology, student services, and administrative systems.',
+    location: 'Los Angeles County, CA',
+    avatar: 'local-profile-image',
   },
   /**
    * If you are deploying to https://<USERNAME>.github.io/, for example your repository is at https://github.com/arifszn/arifszn.github.io, set base to '/'.
@@ -12,8 +19,8 @@ const CONFIG = {
   base: '/gitprofile/',
   projects: {
     github: {
-      display: true, // Display GitHub projects?
-      header: 'Github Projects',
+      display: false, // GitHub projects are replaced by the work experience section.
+      header: 'Work Experience',
       mode: 'automatic', // Mode can be: 'automatic' or 'manual'
       automatic: {
         sortBy: 'stars', // Sort projects by 'stars' or 'updated'
@@ -31,31 +38,19 @@ const CONFIG = {
     external: {
       header: 'My Projects',
       // To hide the `External Projects` section, keep it empty.
-      projects: [
-        {
-          title: 'Project Name',
-          description:
-            'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed euismod, nunc ut.',
-          imageUrl:
-            'https://img.freepik.com/free-vector/illustration-gallery-icon_53876-27002.jpg',
-          link: 'https://example.com',
-        },
-        {
-          title: 'Project Name',
-          description:
-            'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed euismod, nunc ut.',
-          imageUrl:
-            'https://img.freepik.com/free-vector/illustration-gallery-icon_53876-27002.jpg',
-          link: 'https://example.com',
-        },
-      ],
+      projects: [],
     },
   },
-  seo: { title: 'Portfolio of Ariful Alam', description: '', imageURL: '' },
+  seo: {
+    title: 'Portfolio of Christian Marbury',
+    description:
+      'Christian Marbury, Software Engineering student based in Los Angeles County.',
+    imageURL: '',
+  },
   social: {
-    linkedin: 'ariful-alam',
-    x: 'arif_szn',
-    mastodon: 'arifszn@mastodon.social',
+    linkedin: '',
+    x: '',
+    mastodon: '',
     researchGate: '',
     facebook: '',
     instagram: '',
@@ -65,97 +60,110 @@ const CONFIG = {
     udemy: '',
     dribbble: '',
     behance: '',
-    medium: 'arifszn',
-    dev: 'arifszn',
+    medium: '',
+    dev: '',
     stackoverflow: '', // example: '1/jeff-atwood'
     discord: '',
     telegram: '',
-    website: 'https://www.arifszn.com',
+    website: '',
     phone: '',
-    email: '',
+    email: 'cjmarbury03@gmail.com',
   },
   resume: {
-    fileUrl:
-      'https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf', // Empty fileUrl will hide the `Download Resume` button.
+    fileUrl: '', // Empty fileUrl will hide the `Download Resume` button.
   },
   skills: [
-    'PHP',
-    'Laravel',
-    'JavaScript',
-    'React.js',
-    'Node.js',
-    'Nest.js',
-    'MySQL',
-    'PostgreSQL',
-    'Git',
-    'Docker',
-    'PHPUnit',
-    'CSS',
-    'Antd',
-    'Tailwind',
+    'Software Engineering',
+    'PowerShell',
+    'Help Desk Ticketing',
+    'Hardware Inventory',
+    'Software Inventory',
+    'Banner',
+    'OnBase',
+    'Smartsheet',
+    'Excel',
+    'Microsoft Teams',
+    'SARS',
+    'Student Records',
   ],
   experiences: [
     {
-      company: 'Company Name',
-      position: 'Position',
-      from: 'September 2021',
-      to: 'Present',
-      companyLink: 'https://example.com',
+      company: 'Citrus College',
+      position: 'EOPS & CARE Student Services Assistant',
+      from: 'August 2024',
+      to: 'March 2025',
+      highlights: [
+        'Evaluated student transcripts for academic progress and program eligibility.',
+        'Supported student records, registration, tutoring arrangements, and office workflows.',
+        'Updated student information across Smartsheet, Banner, OnBase, Excel, Microsoft Teams, and SARS.',
+        'Coordinated with counselors and staff to connect students with resources.',
+      ],
     },
     {
-      company: 'Company Name',
-      position: 'Position',
-      from: 'July 2019',
-      to: 'August 2021',
-      companyLink: 'https://example.com',
+      company: 'Mount San Antonio College Admissions and Records',
+      position: 'Admissions Assistant Level II',
+      from: 'August 2021',
+      to: 'November 2023',
+      highlights: [
+        'Answered student questions at the front counter and over the phone.',
+        'Used Banner, OnBase, and Smartsheet to retrieve and update student records.',
+        'Assisted students with transcript orders and important document retrieval.',
+        'Collaborated with academic advisors to support students navigating academic programs.',
+      ],
+    },
+    {
+      company: 'Mount San Antonio College Academic Technology',
+      position: 'IT/Academic Technology Intern',
+      from: 'August 2022',
+      to: 'October 2023',
+      highlights: [
+        'Logged, triaged, and updated help desk tickets with clear case notes.',
+        'Maintained hardware and software inventory spreadsheets for auditing.',
+        'Archived loaner device agreements and check-in/out logs.',
+        'Connected PowerShell scripts with the centralized software inventory platform.',
+      ],
+    },
+    {
+      company: 'Target',
+      position: 'Customer Advocate',
+      from: 'August 2021',
+      to: 'September 2021',
+      highlights: [
+        'Provided guest service across multiple store areas.',
+        'Resolved guest concerns through communication and problem solving.',
+        'Supported efficient, compliant front-end operations.',
+      ],
     },
   ],
   certifications: [
     {
-      name: 'Lorem ipsum',
-      body: 'Lorem ipsum dolor sit amet',
-      year: 'March 2022',
-      link: 'https://example.com',
+      name: 'AWS Certified Cloud Practitioner',
+      body: 'Amazon Web Services certification',
+      year: 'Earned April 2026',
+      link: 'aws-certificate-pdf',
+    },
+    {
+      name: 'ITIL 4 Foundations',
+      body: 'IT service management foundation certification',
+      year: 'Earned April 2026',
+      link: 'itil4-certificate-pdf',
     },
   ],
   educations: [
     {
-      institution: 'Institution Name',
-      degree: 'Degree',
-      from: '2015',
-      to: '2019',
-    },
-    {
-      institution: 'Institution Name',
-      degree: 'Degree',
-      from: '2012',
-      to: '2014',
+      institution: 'Western Governors University',
+      degree: 'Bachelor of Science, Software Engineering',
+      from: 'Graduated',
+      to: 'May 2026',
     },
   ],
   publications: [
-    {
-      title: 'Publication Title',
-      conferenceName: '',
-      journalName: 'Journal Name',
-      authors: 'John Doe, Jane Smith',
-      link: 'https://example.com',
-      description:
-        'Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.',
-    },
-    {
-      title: 'Publication Title',
-      conferenceName: 'Conference Name',
-      journalName: '',
-      authors: 'John Doe, Jane Smith',
-      link: 'https://example.com',
-      description:
-        'Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.',
-    },
+    // Publications are not displayed in this customized layout.
   ],
   // Display articles from your medium or dev account. (Optional)
   blog: {
     source: 'dev', // medium | dev
-    username: 'arifszn', // to hide blog section, keep it empty
+    username: '', // to hide blog section, keep it empty
     limit: 2, // How many articles to display. Max is 10.
   },
   googleAnalytics: {
@@ -164,11 +172,11 @@ const CONFIG = {
   // Track visitor interaction and behavior. https://www.hotjar.com
   hotjar: { id: '', snippetVersion: 6 },
   themeConfig: {
-    defaultTheme: 'lofi',
+    defaultTheme: 'business',
 
     // Hides the switch in the navbar
     // Useful if you want to support a single color mode
-    disableSwitch: false,
+    disableSwitch: true,
 
     // Should use the prefers-color-scheme media-query,
     // using user system preferences, instead of the hardcoded defaultTheme
@@ -219,13 +227,9 @@ const CONFIG = {
   },
 
   // Optional Footer. Supports plain text or HTML.
-  footer: `Made with <a 
-      class="text-primary" href="https://github.com/arifszn/gitprofile"
-      target="_blank"
-      rel="noreferrer"
-    >GitProfile</a> and ❤️`,
+  footer: '',
 
-  enablePWA: true,
+  enablePWA: false,
 };
 
 export default CONFIG;

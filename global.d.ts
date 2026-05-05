@@ -3,6 +3,19 @@ interface Github {
    * GitHub org/user name
    */
   username: string;
+
+  /**
+   * Display GitHub in the details card?
+   */
+  display?: boolean;
+}
+
+interface LocalProfile {
+  name: string;
+  bio?: string;
+  location?: string;
+  company?: string;
+  avatar?: string;
 }
 
 interface GitHubProjects {
@@ -221,6 +234,7 @@ interface Experience {
   from: string;
   to: string;
   companyLink?: string;
+  highlights?: Array<string>;
 }
 
 interface Certification {
@@ -316,6 +330,11 @@ interface Config {
    * GitHub config
    */
   github: Github;
+
+  /**
+   * Local profile details. When provided, these are used instead of GitHub API profile data.
+   */
+  profile?: LocalProfile;
 
   /**
    * Vite's base url
